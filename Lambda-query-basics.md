@@ -18,7 +18,7 @@ Let say you are working with a parameter of the following type:
 }`
 
 So you can filter results by writing something like:
-`x=>x.Id == 12 && x.TimeStamp > "2016/01/01" && x.Description ~ "contains"`
+`x=>x.Id == 12 || (x.TimeStamp > "2016/01/01" && x.Description ~ "contains")`
 
 operator `~` above is similar to `contains()`
 
