@@ -11,11 +11,11 @@ Lamda query basics:
 Every lambda starts with parameter expression like "x=>" where "x" is parameter name.
 
 Let say you are working with a parameter of the following type:
-{
-   Id as int,
-   TimeStamp as DateTime,
-   Description as string
-}
+`{`
+   `Id as int,`
+   `TimeStamp as DateTime,`
+   `Description as string`
+`}`
 
 So you can filter results by writing something like:
 x=>x.Id == 12 && x.TimeStamp > "2016/01/01" && x.Description ~ "contains"
