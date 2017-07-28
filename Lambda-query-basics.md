@@ -18,17 +18,17 @@ Let say you are working with a parameter of the following type:
 }`
 
 So you can filter results by writing something like:
-x=>x.Id == 12 && x.TimeStamp > "2016/01/01" && x.Description ~ "contains"
+`x=>x.Id == 12 && x.TimeStamp > "2016/01/01" && x.Description ~ "contains"`
 
-operator "~" above is similar to contains() 
+operator `~` above is similar to `contains()`
 
 Another useful lambda that returns everything :
-x=>true
+`x=>true`
 
 Working with data conversion:
 
 Sometime you need to cast data in lambda expressions. For example in data structure like 
-{
+`{
    Id as long
-}
-query x=>x.Id == 12 will fail. You need to cast data to the appropriate type as x=>x.Id == (long)12
+}`
+query `x=>x.Id == 12` will fail. You need to cast data to the appropriate type as` x=>x.Id == (long)12`
