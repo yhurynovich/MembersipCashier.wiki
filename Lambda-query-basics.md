@@ -1,4 +1,4 @@
-Basic principles:
+## Basic principles:
 
 Project architecture dictates propagation of same data structures through all the application tiers, i.e. 
  - database entities have the same number of fields and the same names as the corresponding WCF DataContracts in business layer and the
@@ -6,15 +6,15 @@ Project architecture dictates propagation of same data structures through all th
 
 In other words, knowing database fields will help you to construct proper lambda expression
 
-Lamda query basics:
+## Lamda query basics:
 
 Every lambda starts with parameter expression like "x=>" where "x" is parameter name.
 
 Let say you are working with a parameter of the following type:
 `{
-   Id as int,
-   TimeStamp as DateTime,
-   Description as string
+    Id as int,
+    TimeStamp as DateTime,
+    Description as string
 }`
 
 So you can filter results by writing something like:
@@ -25,7 +25,7 @@ operator `~` above is similar to `contains()`
 Another useful lambda that returns everything :
 `x=>true`
 
-Working with data conversion:
+## Working with data conversion:
 
 Sometime you need to cast data in lambda expressions. For example in data structure like 
 `{
