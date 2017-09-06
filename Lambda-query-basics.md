@@ -35,4 +35,4 @@ query `x=>x.Id == 12` will fail. You need to cast data to the appropriate type a
 
 ## "Contains" queries:
 
-There is currently no support for "Contains" queries. Use work around as x => x.Id==6 && x.Id==7 && ...
+There is currently no support for "Contains" queries. Use work around as `x => x.Id==6 && x.Id==7 && ...`
