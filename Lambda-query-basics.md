@@ -32,3 +32,7 @@ Sometime you need to cast data in lambda expressions. For example in data struct
    Id as long
 }`
 query `x=>x.Id == 12` will fail. You need to cast data to the appropriate type as` x=>x.Id == (long)12`
+
+## "Contains" queries:
+
+There is currently no support for "Contains" queries. Use work around as x => x.ProductId!=6 && x.ProductId!=7 && ...
