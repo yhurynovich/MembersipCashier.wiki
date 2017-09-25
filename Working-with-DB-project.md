@@ -1,1 +1,3 @@
-test
+![1) Right mouse click project file and select "Schema Compare"](https://e65bfbbb-a-dbfc9ff1-s-sites.googlegroups.com/a/hitechmaster.net/what-they-don-t-want-you-to-know/nhs/DB_project.png)
+![2) Select local database](https://e65bfbbb-a-dbfc9ff1-s-sites.googlegroups.com/a/hitechmaster.net/what-they-don-t-want-you-to-know/nhs/DB_project2.png)
+![3) Click compare; Select tables to update; Click "Update"](https://e65bfbbb-a-dbfc9ff1-s-sites.googlegroups.com/a/hitechmaster.net/what-they-don-t-want-you-to-know/nhs/DB_project3.png)
